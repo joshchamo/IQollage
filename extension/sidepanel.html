@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Scissor Drawer</title>
+    <link rel="stylesheet" href="sidepanel.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <h1>Web Scissor Drawer</h1>
+        <p>Your saved segments (Max 5)</p>
+        <button id="btn-open-board" class="btn btn-primary" style="width: 100%; margin-top: 16px;">🎨 Open Moodboard</button>
+    </header>
+
+    <main class="drawer-content">
+        <div id="empty-state" class="empty-state">
+            <div class="empty-icon">✂️</div>
+            <p>No segments yet.</p>
+            <span>Activate the Web Scissor on any page to start collecting items.</span>
+        </div>
+        
+        <div id="segments-grid" class="segments-grid">
+            <!-- Segments will be injected here -->
+        </div>
+    </main>
+
+    <script src="sidepanel.js"></script>
+</body>
+</html>

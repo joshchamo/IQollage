@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Scissor Moodboard</title>
+    <link rel="stylesheet" href="moodboard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header class="toolbar">
+            <h1>🎨 Moodboard</h1>
+            <div class="actions">
+                <button id="btn-mb-cancel" class="btn btn-secondary">Close</button>
+                <button id="btn-mb-export" class="btn btn-primary">⬇️ Download Collage</button>
+            </div>
+        </header>
+        
+        <main class="board-container">
+            <div id="board" class="board">
+                <!-- Items will be placed here -->
+            </div>
+        </main>
+        
+        <!-- Hidden canvas for exporting -->
+        <canvas id="export-canvas" style="display: none;"></canvas>
+    </div>
+
+    <!-- Notice we DO NOT import transformers.js here! -->
+    <script src="moodboard.js"></script>
+</body>
+</html>

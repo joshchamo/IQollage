@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Scissor</title>
+    <link rel="stylesheet" href="scissor.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="loading" class="loading-overlay">
+        <div class="spinner"></div>
+        <h2 id="loading-text">Loading Model...</h2>
+        <p>First load takes a bit longer as the AI downloads to your browser (~5MB).</p>
+    </div>
+
+    <div class="app-container" style="display: none;">
+        <header class="toolbar">
+            <h1>Web Scissor</h1>
+            <div class="actions">
+                <button id="btn-cancel" class="btn btn-secondary">Cancel</button>
+                <button id="btn-save" class="btn btn-primary" disabled>Save Segment</button>
+            </div>
+        </header>
+
+        <div class="mode-toolbar">
+            <button id="btn-mode-new" class="btn-mode active" title="Start a completely new segment">New Segment</button>
+            <button id="btn-mode-add" class="btn-mode" title="Add to current segment">Add (+)</button>
+            <button id="btn-mode-remove" class="btn-mode" title="Remove from current segment">Remove (-)</button>
+            <button id="btn-invert" class="btn-mode" title="Invert the current mask">Invert</button>
+            <button id="btn-clear" class="btn-mode danger">Clear</button>
+        </div>
+
+        <main class="canvas-container">
+            <p class="instruction">Click on the object you want to segment</p>
+            <div class="canvas-wrapper">
+                <canvas id="image-canvas"></canvas>
+                <canvas id="mask-canvas"></canvas>
+                <canvas id="points-canvas"></canvas>
+            </div>
+        </main>
+    </div>
+
+    <!-- We load transformers library -->
+    <script type="module" src="scissor.js"></script>
+</body>
+</html>
